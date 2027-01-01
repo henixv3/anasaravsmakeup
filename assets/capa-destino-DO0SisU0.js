@@ -1,0 +1,1 @@
+var e=`/anasaravsmakeup/assets/capa-destino-CQVGHaw5.webp`;export{e as t};
