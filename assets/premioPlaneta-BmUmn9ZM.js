@@ -1,4 +1,4 @@
-import{J as e,O as t,p as n,u as r}from"./efeitos-DwZosJmz.js";var i=[[104,62,`#FFD23F`,`Mente`],[82,98,`#2F7BFF`,`Espaço`],[122,112,`#D3203E`,`Realidade`],[66,148,`#9B4DFF`,`Poder`],[104,158,`#35D07F`,`Tempo`],[142,170,`#FF8A1F`,`Alma`]];function a(a){a.innerHTML=`<div class="jg-painel jg-premio">
+import{J as e,O as t,p as n,u as r}from"./efeitos-BuA6EtER.js";var i=[[104,62,`#FFD23F`,`Mente`],[82,98,`#2F7BFF`,`Espaço`],[122,112,`#D3203E`,`Realidade`],[66,148,`#9B4DFF`,`Poder`],[104,158,`#35D07F`,`Tempo`],[142,170,`#FF8A1F`,`Alma`]];function a(a){a.innerHTML=`<div class="jg-painel jg-premio">
       <p class="rotulo jg-selo">Presente do planeta</p>
       <h2>Seis bolas para a árvore</h2>
       <svg class="jg-premio-arvore" viewBox="0 0 200 240" role="img" aria-label="Árvore de Natal com seis bolas coloridas">
